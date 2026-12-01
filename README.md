@@ -4,8 +4,7 @@ A curated and searchable database of Full Motion Video (FMV) games, live-action 
 
 Live Directory
 
-Browse the Catalog: FMV Hub Live Directory (replace with your actual hosted website URL)
-
+Browse the Catalog: FMV Hub Live Directory https://fmvtitles.netlify.app/
 Features
 
 Searchable & Filterable Catalog: Search across 140+ FMV titles by English or Chinese title, genre, or release date.
